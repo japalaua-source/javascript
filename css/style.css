@@ -1,0 +1,83 @@
+.change-title{color: red;
+font-size: 70px;
+background-color: black;}
+.change-button{
+  background-color: floralwhite;
+  border: none;
+  color: green;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+.parralax {height: 2000px;
+background-image: url("https://static01.nyt.com/images/2015/10/25/magazine/25topography-copper-mines-slide-2H9K/25topography-copper-mines-slide-2H9K-superJumbo.jpg");
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+position: relative;
+color: white;
+align-items: center;
+justify-content: center;
+text-align: center;
+display: flex;}
+body.dark-theme {background: radial-gradient(circle at top right, #FFFFFF,#964B00);
+color: white;}
+body.dark-theme .card{background-color: black;
+color: white;}
+body.dark-theme .btn-primary{background-color:#A34827;
+color: white;}
+body.dark-theme .btn-outline-dark{background-color: #A34827;
+color: white;}
+.burger {display: none;
+flex-direction:column;
+justify-content: space-around;
+width: 50px;
+height: 42px;
+background:transparent;
+border: none;
+cursor: pointer;
+z-index: 1000;}
+.burger div {width: 100%;
+height: 6px;
+background-color: silver;
+border-radius: 2px;
+transition: 0.3s;}
+@media (max-width: 768px){.burger.open div:nth-child(1){transform:rotate(45deg)translate(10px,10px);}.burger.open div:nth-child(2){opacity:0;}.burger.open div:nth-child(3){transform:rotate(-45deg)translate(8px,-10px);}
+.nav {display: none;}
+.burger {display: flex;} 
+.nav-menu ul {position: absolute;
+top: 80px;
+left: 80px;
+background: rgba(0, 0, 0, 0.9);
+border-radius: 10px;
+padding: 15px 0;
+display: flex;
+flex-direction: column;
+align-items: center;
+list-style: none;
+gap:15px;
+width: 200px;
+opacity: 0;
+transform:translateY(-20px);
+pointer-events: none;
+transition: all 0.3s ease;
+z-index: 999;}
+.nav-menu ul.show {opacity: 1;
+transform:translateY(0px);
+pointer-events: all;}
+.nav-menu {width:50px;
+display: flex;
+flex-direction: column;
+align-items: center;}
+.nav-menu .nav-link{color: white;
+font-size: 18px}
+} 
+.video_content {position: absolute;
+bottom: 0;
+width: 100%;}
+.video {position: relative;}
+.timer {margin-left: 350px} 

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>metal pipe</title>
+</head>
+<body>
+<header>
+<div>
+<button class="btn btn-outline-dark mt-3" id="themeToggle">
+change theme
+</button>
+<nav class="nav-menu">
+<ul class="nav">
+<li class="nav-item">
+<a href="#"class = "nav-link">different pipes</a>
+</li>
+<li class="nav-item">
+<a href="#"class = "nav-link">contacts</a>
+</li>
+<li class="nav-item">
+<a href="#"class = "nav-link">bundles</a>
+</li>
+</ul>
+<button class="burger"id ="burgerBtn">
+<div>
+
+</div>
+<div>
+
+</div>
+<div>
+	
+</div>
+</button>
+</nav>
+</div>
+</header>
+<div>
+<h1 id="animated-title">
+
+</h1>
+</div>
+<section class="product">
+<div class="container">
+<h1 class="product_title"onclick="changeTitle()">
+metal pipe
+</h1>
+<img class="product_img"src="img/metal_pipe.webp">
+<h2 class="product_description">
+description
+</h2>
+<p class="product_text">
+A metal pipe is a cylindrical tube made from metals such as steel, aluminum, copper, or iron. It is designed to transport fluids, gases, or solids, or to provide structural support in construction and engineering. Metal pipes are durable, corrosion-resistant (depending on the material), and available in various diameters and thicknesses.
+</p>
+<h2 class="product_title">
+price
+</h2>
+<p class="product_price" onclick="getSell()">
+1600$-4800$
+</p>
+<button class="product_button">
+buy plz
+</button>
+</div>
+<div class="container bg-dark p-2 mt-3 d-inline-block timer">
+<h2>
+timer
+</h2>
+<p class="text-white">
+Time passed: <span id="seconds"class="text-white">0</span> s</p>
+<button id="startBtn"class="btn btn-outline-success">start</button>
+<button id="resetBtn"class="btn btn-warning">reset</button>
+<button id="stopBtn"class="btn btn-dark">stop</button>
+</p>
+</div>
+</section>
+<section class="similar-products">
+<div class="container">
+<h2>Similar items</h2>
+<ul class="similar-products_list d-flex justify-content-between flex-wrap">
+<li class="similar-products_item mb-3">
+<div class="card" style="width: 18rem;">
+<img src="img/pipe.jpeg"class= "card-img-top">
+<div class ="card-body">
+<h5 class="card-text">copper pipe
+</h5>
+<p class="card-text">copper pipe is a quality pipe.
+<a href="#"class="btn btn-primary">Buy Now!</a>
+
+</p>
+
+</div>
+
+</div>
+</li>
+
+</ul>
+</div>
+</section>
+<section class="parralax">
+<div class="container">
+<h2>
+this is parralax section
+</h2>
+<p>
+this is the parralax effect on css and javascript
+</p>
+</div>
+</section>
+<section class="video">
+
+<video class="video_video">
+<source src="video/video1.mp4" type="video/mp4"class = "video_src">
+
+</video>
+<div class="video_content">
+<div class="video_controls">
+<button class="video_play btn btn-warning"onclick="videoPlay()">
+play
+</button>
+<button class="video_pause btn btn-warning"onclick='videoPause()'>
+pause
+</button>
+<button class="video_mute btn btn-warning"onclick='videoMute()'>
+mute
+</button>
+<button class="video_unmute btn btn-warning"onclick='videoUnmute()'>
+unmute
+</button>
+<button class="video_previous btn btn-warning"onclick='videoPrev()'>
+previous
+</button>
+<button class="video_next btn btn-warningtim"onclick='videoNext()'>
+next
+</button>
+</div>
+<div>
+<h3 class="video_name">
+Metal Pipe Falling Sound Variations in 60 seconds
+</h3>
+<h4 class="video_author">
+Abstract Memes
+</h4>
+</div>
+</div>
+
+</section>
+<script src="js/script.js">
+</script>
+<script src="js/timer.js">
+</script>
+</body>
+</html>
